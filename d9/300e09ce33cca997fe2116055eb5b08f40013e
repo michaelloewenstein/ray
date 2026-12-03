@@ -1,0 +1,251 @@
+release/serve_tests/model-serving-benchmark/README.md
+  s_dd3a54b317fde3::t_a113fc9cdd8661 1-393
+release/serve_tests/model-serving-benchmark/benchmarks/cleanup_all_resources.sh
+  s_dd3a54b317fde3::t_bfd6a5aa50ae27 1-17
+release/serve_tests/model-serving-benchmark/benchmarks/gpu-embed/README.md
+  s_dd3a54b317fde3::t_82a28bc2dc4b7f 1-57
+release/serve_tests/model-serving-benchmark/benchmarks/gpu-embed/direct/Dockerfile
+  s_dd3a54b317fde3::t_9d48fd674b36d6 1-17
+release/serve_tests/model-serving-benchmark/benchmarks/gpu-embed/direct/app.py
+  s_dd3a54b317fde3::t_c976a9289c9b7d 1-153
+release/serve_tests/model-serving-benchmark/benchmarks/gpu-embed/direct/k8s/deployment.yaml
+  s_dd3a54b317fde3::t_9ab966d0bb0edf 1-67
+release/serve_tests/model-serving-benchmark/benchmarks/gpu-embed/direct/k8s/service.yaml
+  s_dd3a54b317fde3::t_f4bec8ef401519 1-14
+release/serve_tests/model-serving-benchmark/benchmarks/gpu-embed/fixtures/generate_fixtures.py
+  s_dd3a54b317fde3::t_75d112aef5a1d6 1-76
+release/serve_tests/model-serving-benchmark/benchmarks/gpu-embed/fixtures/queries.jsonl
+  s_dd3a54b317fde3::t_ec80168133e98a 1-2000
+release/serve_tests/model-serving-benchmark/benchmarks/gpu-embed/loadgen/job-k6-embed.yaml
+  s_dd3a54b317fde3::t_2178bb33650477 1-83
+release/serve_tests/model-serving-benchmark/benchmarks/gpu-embed/loadgen/k6_embed.js
+  s_dd3a54b317fde3::t_827e40a934e101 1-124
+release/serve_tests/model-serving-benchmark/benchmarks/gpu-embed/loadgen/run_embed_matrix.py
+  s_dd3a54b317fde3::t_0ad407cd6ebd0b 1-285
+release/serve_tests/model-serving-benchmark/benchmarks/gpu-embed/ray/Dockerfile
+  s_dd3a54b317fde3::t_399aae87f8bf8e 1-16
+release/serve_tests/model-serving-benchmark/benchmarks/gpu-embed/ray/rayservice-embed.yaml
+  s_dd3a54b317fde3::t_f517e7dc7226db 1-168
+release/serve_tests/model-serving-benchmark/benchmarks/gpu-embed/ray/serve_embed.py
+  s_dd3a54b317fde3::t_354dfcd4d133c1 1-122
+release/serve_tests/model-serving-benchmark/benchmarks/phase2-cpu-rerun/00-namespace.yaml
+  s_dd3a54b317fde3::t_f22c271656d941 1-8
+release/serve_tests/model-serving-benchmark/benchmarks/phase2-cpu-rerun/01-direct-serving.yaml
+  s_dd3a54b317fde3::t_582ab2e5501185 1-106
+release/serve_tests/model-serving-benchmark/benchmarks/phase2-cpu-rerun/02-ray-python-proxy.yaml
+  s_dd3a54b317fde3::t_58be584d8c6947 1-209
+release/serve_tests/model-serving-benchmark/benchmarks/phase2-cpu-rerun/03-ray-haproxy.yaml
+  s_dd3a54b317fde3::t_c1d7dffc298ee8 1-225
+release/serve_tests/model-serving-benchmark/benchmarks/phase2-cpu-rerun/03b-ray-haproxy-local.yaml
+  s_dd3a54b317fde3::t_3c8996e200af82 1-227
+release/serve_tests/model-serving-benchmark/benchmarks/phase2-cpu-rerun/04-loadgen-driver.yaml
+  s_dd3a54b317fde3::t_5cb573f5aa2fa2 1-71
+release/serve_tests/model-serving-benchmark/benchmarks/phase2-cpu-rerun/README.md
+  s_dd3a54b317fde3::t_27026e306404b8 1-95
+release/serve_tests/model-serving-benchmark/benchmarks/phase2-cpu-rerun/preflight.sh
+  s_dd3a54b317fde3::t_4529691490ada3 1-445
+release/serve_tests/model-serving-benchmark/benchmarks/phase3-gpu-rerun/00-namespace.yaml
+  s_dd3a54b317fde3::t_50e86b9f7d0ae5 1-8
+release/serve_tests/model-serving-benchmark/benchmarks/phase3-gpu-rerun/01-direct-gpu.yaml
+  s_dd3a54b317fde3::t_1d04b2f02644a1 1-93
+release/serve_tests/model-serving-benchmark/benchmarks/phase3-gpu-rerun/02-ray-ha.yaml
+  s_dd3a54b317fde3::t_b11d56fd4b1ddf 1-200
+release/serve_tests/model-serving-benchmark/benchmarks/phase3-gpu-rerun/03-loadgen-driver.yaml
+  s_dd3a54b317fde3::t_f00cec93c560e2 1-81
+release/serve_tests/model-serving-benchmark/benchmarks/phase3-gpu-rerun/README.md
+  s_dd3a54b317fde3::t_685b8decd3adbe 1-112
+release/serve_tests/model-serving-benchmark/benchmarks/phase3-gpu-rerun/loadgen/k6_embed.js
+  s_dd3a54b317fde3::t_2a847042f490e1 1-124
+release/serve_tests/model-serving-benchmark/benchmarks/phase3-gpu-rerun/loadgen/run_gpu_matrix.py
+  s_dd3a54b317fde3::t_110170532994c6 1-486
+release/serve_tests/model-serving-benchmark/benchmarks/phase3-gpu-rerun/make_charts.py
+  s_dd3a54b317fde3::t_248382d4565dd4 1-437
+release/serve_tests/model-serving-benchmark/benchmarks/phase3-gpu-rerun/preflight.sh
+  s_dd3a54b317fde3::t_04a5196a70e9cc 1-541
+release/serve_tests/model-serving-benchmark/docs/images/phase2_cpu_latency_comparison.svg
+  s_dd3a54b317fde3::t_5ad1d62d30f8a2 1-1951
+release/serve_tests/model-serving-benchmark/docs/images/phase2_transit_breakdown.svg
+  s_dd3a54b317fde3::t_8f084b2f58b838 1-2140
+release/serve_tests/model-serving-benchmark/docs/images/phase3_gpu_latency_tail_overload.svg
+  s_dd3a54b317fde3::t_45970e57cf8456 1-2426
+release/serve_tests/model-serving-benchmark/docs/images/phase3_gpu_rerun_latency_tail.svg
+  s_dd3a54b317fde3::t_7199ab61548668 1-217
+release/serve_tests/model-serving-benchmark/docs/images/phase3_gpu_rerun_throughput_scaling.svg
+  s_dd3a54b317fde3::t_f141e94d253551 1-120
+release/serve_tests/model-serving-benchmark/docs/images/phase3_gpu_throughput_scaling.svg
+  s_dd3a54b317fde3::t_c9e946955554ef 1-2342
+release/serve_tests/model-serving-benchmark/docs/phase3-gpu-embeddings-plan.md
+  s_dd3a54b317fde3::t_fb71455abee358 1-117
+release/serve_tests/model-serving-benchmark/docs/plan.md
+  s_dd3a54b317fde3::t_c5fab657e03cab 1-87
+release/serve_tests/model-serving-benchmark/docs/report.html
+  s_dd3a54b317fde3::t_5bb787c18ff8e0 1-842
+release/serve_tests/model-serving-benchmark/docs/report.md
+  s_dd3a54b317fde3::t_d2e1648d7e6bae 1-175
+release/serve_tests/model-serving-benchmark/docs/superpowers/plans/2026-11-18-phase2-haproxy-rerun.md
+  s_dd3a54b317fde3::t_24054569bcc7d3 1-1061
+release/serve_tests/model-serving-benchmark/docs/superpowers/plans/2026-11-19-phase3-gpu-rerun.md
+  s_dd3a54b317fde3::t_82f09e139f18bd 1-774
+release/serve_tests/model-serving-benchmark/docs/superpowers/specs/2026-11-18-phase2-haproxy-rerun-design.md
+  s_dd3a54b317fde3::t_f74a6a8aeb8618 1-510
+release/serve_tests/model-serving-benchmark/docs/superpowers/specs/2026-11-19-phase3-gpu-rerun-design.md
+  s_dd3a54b317fde3::t_78babe4836d6ba 1-327
+release/serve_tests/model-serving-benchmark/docs/topology-and-request-path.md
+  s_dd3a54b317fde3::t_1747f4345e32a8 1-285
+release/serve_tests/model-serving-benchmark/infra/phase2-rerun/README.md
+  s_dd3a54b317fde3::t_f38971662a8f48 1-125
+release/serve_tests/model-serving-benchmark/infra/phase2-rerun/eksctl-cluster.yaml
+  s_dd3a54b317fde3::t_471a193c1c0254 1-55
+release/serve_tests/model-serving-benchmark/infra/phase3-gpu-rerun/README.md
+  s_dd3a54b317fde3::t_d5a3052bb182ed 1-178
+release/serve_tests/model-serving-benchmark/infra/phase3-gpu-rerun/eksctl-cluster.yaml
+  s_dd3a54b317fde3::t_8566e6c2d9806c 1-57
+release/serve_tests/model-serving-benchmark/infra/phase3-gpu-rerun/nvidia-device-plugin.yaml
+  s_dd3a54b317fde3::t_a4ff7061d5908b 1-58
+release/serve_tests/model-serving-benchmark/k8s/00-namespace.yaml
+  s_dd3a54b317fde3::t_4bbe24452abbd0 1-7
+release/serve_tests/model-serving-benchmark/k8s/01-direct-serving.yaml
+  s_dd3a54b317fde3::t_da5f4b6e47b836 1-98
+release/serve_tests/model-serving-benchmark/k8s/02-ray-serve-python-proxy.yaml
+  s_dd3a54b317fde3::t_8960826c1bfdb9 1-153
+release/serve_tests/model-serving-benchmark/k8s/03-ray-serve-worker-haproxy.yaml
+  s_dd3a54b317fde3::t_5304de8676a36b 1-204
+release/serve_tests/model-serving-benchmark/k8s/04-loadgen-job.yaml
+  s_dd3a54b317fde3::t_de0c6a5f68f09c 1-65
+release/serve_tests/model-serving-benchmark/k8s/README.md
+  s_dd3a54b317fde3::t_b6b1031e5faf79 1-102
+release/serve_tests/model-serving-benchmark/k8s/app/Dockerfile.direct
+  s_dd3a54b317fde3::t_e09e585094f548 1-24
+release/serve_tests/model-serving-benchmark/k8s/app/Dockerfile.ray
+  s_dd3a54b317fde3::t_e1a98af038cb45 1-40
+release/serve_tests/model-serving-benchmark/k8s/app/direct_app.py
+  s_dd3a54b317fde3::t_80e0e25cb682c6 1-76
+release/serve_tests/model-serving-benchmark/k8s/app/ray_serve_app.py
+  s_dd3a54b317fde3::t_6d725ca92507bb 1-111
+release/serve_tests/model-serving-benchmark/loadtest/README.md
+  s_dd3a54b317fde3::t_8d5d609462248f 1-58
+release/serve_tests/model-serving-benchmark/loadtest/fixtures/sample_payloads.jsonl
+  s_dd3a54b317fde3::t_2ff815224a0e8f 1-1000
+release/serve_tests/model-serving-benchmark/loadtest/k6_benchmark.js
+  s_dd3a54b317fde3::t_44d90b9f0d5d10 1-93
+release/serve_tests/model-serving-benchmark/loadtest/run_matrix.py
+  s_dd3a54b317fde3::t_1ac979bf62f19f 1-392
+release/serve_tests/model-serving-benchmark/model/README.md
+  s_dd3a54b317fde3::t_115b86c6bf2d66 1-28
+release/serve_tests/model-serving-benchmark/model/artifacts/model.json
+  s_dd3a54b317fde3::t_ed45b9b61a3f34 1
+release/serve_tests/model-serving-benchmark/model/requirements.txt
+  s_dd3a54b317fde3::t_bda358b2a2fef5 1-3
+release/serve_tests/model-serving-benchmark/model/train.py
+  s_dd3a54b317fde3::t_b6b3108c025749 1-125
+release/serve_tests/model-serving-benchmark/requirements-dev.txt
+  s_dd3a54b317fde3::t_6ccb5039bec359 1-2
+release/serve_tests/model-serving-benchmark/results/README.md
+  s_dd3a54b317fde3::t_42bf78b721e39b 1-54
+release/serve_tests/model-serving-benchmark/results/analyze.py
+  s_dd3a54b317fde3::t_603fbf223bd85b 1-399
+release/serve_tests/model-serving-benchmark/results/analyze_gpu.py
+  s_dd3a54b317fde3::t_cf687ae02c2906 1-515
+release/serve_tests/model-serving-benchmark/results/generate_html_report.py
+  s_dd3a54b317fde3::t_437aa8b5857357 1-686
+release/serve_tests/model-serving-benchmark/results/gpu_embed/generate_table.py
+  s_dd3a54b317fde3::t_1bffade331db1e 1-47
+release/serve_tests/model-serving-benchmark/results/phase1-cpu-xgboost-report.md
+  s_dd3a54b317fde3::t_ce6849f488c347 1-52
+release/serve_tests/model-serving-benchmark/results/phase2-rerun-2026-11-18-report.md
+  s_dd3a54b317fde3::t_812332cc10bf5e 1-163
+release/serve_tests/model-serving-benchmark/results/phase2-rerun-2026-11-18/preflight/cluster-create.log
+  s_dd3a54b317fde3::t_6f47022dc84e7e 1-169
+release/serve_tests/model-serving-benchmark/results/phase2-rerun-2026-11-18/preflight/haproxy-preflight-diagnostics.log
+  s_dd3a54b317fde3::t_80bc45d3a2441a 1-100
+release/serve_tests/model-serving-benchmark/results/phase2-rerun-2026-11-18/preflight/haproxy-preflight.log
+  s_dd3a54b317fde3::t_0902b8bdbfdb54 1-74
+release/serve_tests/model-serving-benchmark/results/phase2-rerun-2026-11-18/preflight/kuberay-image.txt
+  s_dd3a54b317fde3::t_ee52e6a8bb7bf2 1
+release/serve_tests/model-serving-benchmark/results/phase2-rerun-2026-11-18/preflight/local-preflight.log
+  s_dd3a54b317fde3::t_f19b039fec4328 1-65
+release/serve_tests/model-serving-benchmark/results/phase2-rerun-2026-11-18/preflight/nodes.txt
+  s_dd3a54b317fde3::t_67ccccb528fb83 1-5
+release/serve_tests/model-serving-benchmark/results/phase2-rerun-2026-11-18/preflight/python-preflight.log
+  s_dd3a54b317fde3::t_eba2e944493c33 1-52
+release/serve_tests/model-serving-benchmark/results/phase2-rerun-2026-11-18/preflight/ray-serve-live-env-head.txt
+  s_dd3a54b317fde3::t_a5d312aa740bbe 1-3
+release/serve_tests/model-serving-benchmark/results/phase2-rerun-2026-11-18/preflight/ray-serve-live-env-worker.txt
+  s_dd3a54b317fde3::t_bdb8b6881f88f8 1-3
+release/serve_tests/model-serving-benchmark/results/phase2-rerun-2026-11-18/preflight/teardown.log
+  s_dd3a54b317fde3::t_16ee84c5eb0adf 1-95
+release/serve_tests/model-serving-benchmark/results/phase2-rerun-2026-11-18/raw_trials.csv
+  s_dd3a54b317fde3::t_8905199b4fcca4 1-32
+release/serve_tests/model-serving-benchmark/results/phase2-rerun-2026-11-18/run-logs/block1-run.log
+  s_dd3a54b317fde3::t_e97baa0c69fa92 1-95
+release/serve_tests/model-serving-benchmark/results/phase2-rerun-2026-11-18/run-logs/block2-run.log
+  s_dd3a54b317fde3::t_747adbe2a995ae 1-66
+release/serve_tests/model-serving-benchmark/results/phase2-rerun-2026-11-18/run-logs/block3-run.log
+  s_dd3a54b317fde3::t_8561725b6028d3 1-46
+release/serve_tests/model-serving-benchmark/results/phase2-rerun-2026-11-18/summary_report.md
+  s_dd3a54b317fde3::t_b88da659431712 1-105
+release/serve_tests/model-serving-benchmark/results/phase3-gpu-embeddings-report.md
+  s_dd3a54b317fde3::t_1bd7d62be3b1e9 1-119
+release/serve_tests/model-serving-benchmark/results/phase3-gpu-rerun-2026-11-19-report.md
+  s_dd3a54b317fde3::t_acf929fd80891f 1-166
+release/serve_tests/model-serving-benchmark/results/phase3-gpu-rerun-2026-11-19/gblock1/run_order.txt
+  s_dd3a54b317fde3::t_9368c28f2380aa 1-78
+release/serve_tests/model-serving-benchmark/results/phase3-gpu-rerun-2026-11-19/phase3-raw.csv
+  s_dd3a54b317fde3::t_f32dc00f87a8ce 1-61
+release/serve_tests/model-serving-benchmark/results/phase3-gpu-rerun-2026-11-19/preflight/cluster-create.log
+  s_dd3a54b317fde3::t_b6ba28555170af 1-120
+release/serve_tests/model-serving-benchmark/results/phase3-gpu-rerun-2026-11-19/preflight/device-plugin.txt
+  s_dd3a54b317fde3::t_eed82a8885e5a3 1-4
+release/serve_tests/model-serving-benchmark/results/phase3-gpu-rerun-2026-11-19/preflight/gpu-preflight.log
+  s_dd3a54b317fde3::t_c5c67a56c0a426 1-75
+release/serve_tests/model-serving-benchmark/results/phase3-gpu-rerun-2026-11-19/preflight/kuberay-image.txt
+  s_dd3a54b317fde3::t_a59456785d7ccc 1
+release/serve_tests/model-serving-benchmark/results/phase3-gpu-rerun-2026-11-19/preflight/nodes.txt
+  s_dd3a54b317fde3::t_fd23183d665622 1-5
+release/serve_tests/model-serving-benchmark/results/phase3-gpu-rerun-2026-11-19/preflight/teardown.log
+  s_dd3a54b317fde3::t_ae6fbe65aa4557 1-148
+release/serve_tests/model-serving-benchmark/results/phase3-gpu-rerun-2026-11-19/run-logs/gblock1-run.log
+  s_dd3a54b317fde3::t_8b2b56ec92839b 1-435
+release/serve_tests/model-serving-benchmark/results/phase3-gpu-rerun-2026-11-19/summary.md
+  s_dd3a54b317fde3::t_02ad2a4e4c901f 1-80
+release/serve_tests/model-serving-benchmark/results/raw_trials.csv
+  s_dd3a54b317fde3::t_0444fcd3ede48b 1-16
+release/serve_tests/model-serving-benchmark/results/report.html
+  s_dd3a54b317fde3::t_335696c47bddab 1-842
+release/serve_tests/model-serving-benchmark/results/summary_report.md
+  s_dd3a54b317fde3::t_840c3f73ad0743 1-58
+release/serve_tests/model-serving-benchmark/tests/test_analyze.py
+  s_dd3a54b317fde3::t_733118eb4cf09f 1-107
+release/serve_tests/model-serving-benchmark/tests/test_gpu_runner.py
+  s_dd3a54b317fde3::t_0a1b773b1fee25 1-83
+release/serve_tests/model-serving-benchmark/tests/test_infra.py
+  s_dd3a54b317fde3::t_5e33043831de43 1-31
+release/serve_tests/model-serving-benchmark/tests/test_manifests.py
+  s_dd3a54b317fde3::t_da0193190165e8 1-68
+release/serve_tests/model-serving-benchmark/tests/test_phase3_analysis.py
+  s_dd3a54b317fde3::t_bd257d98a1f371 1-88
+release/serve_tests/model-serving-benchmark/tests/test_phase3_infra.py
+  s_dd3a54b317fde3::t_bccdb935eb1a1c 1-41
+release/serve_tests/model-serving-benchmark/tests/test_phase3_manifests.py
+  s_dd3a54b317fde3::t_3e42eefbb3d2bd 1-128
+release/serve_tests/model-serving-benchmark/tests/test_run_matrix.py
+  s_dd3a54b317fde3::t_ff226858f41c4d 1-187
+release/serve_tests/model-serving-benchmark/tests/test_timer_alignment.py
+  s_dd3a54b317fde3::t_4e018231366e6f 1-87
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "d9300e09ce33cca997fe2116055eb5b08f40013e",
+  "prompts": {},
+  "sessions": {
+    "s_dd3a54b317fde3": {
+      "agent_id": {
+        "tool": "gemini",
+        "id": "10eaf554-b8c6-40fd-8894-69f6a329a805",
+        "model": "gemini-3.1-pro-preview"
+      },
+      "human_author": "Michael Loewenstein <michael.loewenstein@deliveryhero.com>"
+    }
+  }
+}
