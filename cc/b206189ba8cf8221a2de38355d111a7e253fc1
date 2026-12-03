@@ -1,0 +1,23 @@
+release/serve_tests/model-serving-benchmark/benchmarks/phase2-cpu-rerun/preflight.sh
+  s_dd3a54b317fde3::t_31f9e081b99471 125,134,160,260,294,300,325
+release/serve_tests/model-serving-benchmark/benchmarks/phase3-gpu-rerun/preflight.sh
+  s_dd3a54b317fde3::t_cbb2ae989c6d99 132,164,202,249,387,404,410,435
+release/serve_tests/model-serving-benchmark/results/gpu_embed/generate_table.py
+  s_dd3a54b317fde3::t_cd6abf906c4391 29-33
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "ccb206189ba8cf8221a2de38355d111a7e253fc1",
+  "prompts": {},
+  "sessions": {
+    "s_dd3a54b317fde3": {
+      "agent_id": {
+        "tool": "gemini",
+        "id": "10eaf554-b8c6-40fd-8894-69f6a329a805",
+        "model": "gemini-3.8-flash"
+      },
+      "human_author": "Michael Loewenstein <michael.loewenstein@deliveryhero.com>"
+    }
+  }
+}
