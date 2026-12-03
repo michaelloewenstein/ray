@@ -1,0 +1,33 @@
+release/serve_tests/model-serving-benchmark/benchmarks/gpu-embed/direct/app.py
+  s_dd3a54b317fde3::t_a556edd8e4f122 45,49,111-112
+release/serve_tests/model-serving-benchmark/benchmarks/gpu-embed/fixtures/generate_fixtures.py
+  s_dd3a54b317fde3::t_432348da6c87c9 46-48
+release/serve_tests/model-serving-benchmark/benchmarks/gpu-embed/loadgen/run_embed_matrix.py
+  s_dd3a54b317fde3::t_535f27011164d6 80,83-85,89,92-94
+release/serve_tests/model-serving-benchmark/benchmarks/gpu-embed/ray/serve_embed.py
+  s_dd3a54b317fde3::t_db3276dcd11413 93-94
+release/serve_tests/model-serving-benchmark/benchmarks/phase3-gpu-rerun/loadgen/run_gpu_matrix.py
+  s_dd3a54b317fde3::t_53b509867ab712 131,134-136,140,143-145
+release/serve_tests/model-serving-benchmark/benchmarks/phase3-gpu-rerun/make_charts.py
+  s_dd3a54b317fde3::t_89d2264be62591 100-101
+release/serve_tests/model-serving-benchmark/k8s/app/direct_app.py
+  s_dd3a54b317fde3::t_7fe262f388d4d7 45-46
+release/serve_tests/model-serving-benchmark/k8s/app/ray_serve_app.py
+  s_dd3a54b317fde3::t_8b29dfa3c25d93 75-76
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "229dc4a730266b2edc14094a2e1bccaa13b57cb4",
+  "prompts": {},
+  "sessions": {
+    "s_dd3a54b317fde3": {
+      "agent_id": {
+        "tool": "gemini",
+        "id": "10eaf554-b8c6-40fd-8894-69f6a329a805",
+        "model": "gemini-3.8-flash"
+      },
+      "human_author": "Michael Loewenstein <michael.loewenstein@deliveryhero.com>"
+    }
+  }
+}
