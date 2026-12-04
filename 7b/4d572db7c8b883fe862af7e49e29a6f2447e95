@@ -1,0 +1,19 @@
+release/serve_tests/model-serving-benchmark/tests/conftest.py
+  s_dd3a54b317fde3::t_193b5055c94fc9 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "7b4d572db7c8b883fe862af7e49e29a6f2447e95",
+  "prompts": {},
+  "sessions": {
+    "s_dd3a54b317fde3": {
+      "agent_id": {
+        "tool": "gemini",
+        "id": "10eaf554-b8c6-40fd-8894-69f6a329a805",
+        "model": "gemini-3.8-flash"
+      },
+      "human_author": "Michael Loewenstein <michael.loewenstein@deliveryhero.com>"
+    }
+  }
+}
